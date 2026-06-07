@@ -1016,10 +1016,3 @@ PRODUCT_PACKAGES += \
     android.hardware.security.sharedsecret-service.beanpod.xml \
     manifest.microtrust.xml \
     manifest_wechat.xml
-
-ifeq ($(BOARD_HAVE_MTK_FM),true)
-PRODUCT_COPY_FILES += \
-    vendor/xiaomi/rembrandt/proprietary/vendor/etc/init/init.fmradio_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.fmradio_drv.rc \
-    vendor/xiaomi/rembrandt/proprietary/vendor/firmware/mt6635_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6635_fm_v1_coeff.bin \
-    vendor/xiaomi/rembrandt/proprietary/vendor/firmware/mt6635_fm_v1_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6635_fm_v1_patch.bin
-endif
